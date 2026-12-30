@@ -115,7 +115,7 @@ func newAllInternalRules(
 			autoDisableType,
 		),
 		rules.NewEnumNamesUpperCamelCaseRule(
-			option.EnumFieldNamesUpperSnakeCase.Severity,
+			option.EnumNamesUpperCamelCase.Severity,
 			fixMode,
 			autoDisableType,
 		),
