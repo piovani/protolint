@@ -22,7 +22,11 @@ func NewPluralizeClient() *PluralizeClient {
 
 // ToPlural converts the given string to its plural name.
 func (c *PluralizeClient) ToPlural(s string) string {
-	return c.client.Plural(c.client.Singular(s))
+	singular := c.client.Singular(s)
+	if singular == "" {
+		return s
+	}
+	return c.client.Plural(singular)
 }
 
 // AddPluralRule adds a pluralization rule to the collection.

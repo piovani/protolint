@@ -44,6 +44,10 @@ func TestRepeatedFieldNamesPluralizedRule_Apply(t *testing.T) {
 								IsRepeated: true,
 								FieldName:  "singers",
 							},
+							&parser.Field{
+								IsRepeated: true,
+								FieldName:  "s",
+							},
 							&parser.GroupField{
 								IsRepeated: true,
 								GroupName:  "people",
