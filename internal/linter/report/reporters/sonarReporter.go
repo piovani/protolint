@@ -5,6 +5,7 @@ import (
 	"io"
 
 	"github.com/yoheimuta/protolint/linter/report"
+	"github.com/yoheimuta/protolint/linter/rule"
 )
 
 const (
@@ -74,7 +75,7 @@ func (s SonarReporter) Report(w io.Writer, fs []report.Failure) error {
 }
 
 func getSonarSeverity(severity string) string {
-	if severity == "warn" {
+	if severity == string(rule.SeverityWarning) {
 		return severityWarn
 	}
 
